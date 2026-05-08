@@ -1,0 +1,26 @@
+<svg viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg">
+  <!-- ShopRite App Icon - Light version -->
+  <defs>
+    <style>
+      .primary { fill: #0F5E4B; }
+      .accent { fill: #F2A900; }
+      .icon-line { stroke: #0F5E4B; stroke-width: 6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="192" height="192" class="primary" rx="40" />
+  
+  <!-- Shopping bag icon in white -->
+  <g transform="translate(96, 96)">
+    <!-- Bag body -->
+    <path d="M -35 -25 L -30 -45 Q -30 -50 -25 -50 L 25 -50 Q 30 -50 30 -45 L 35 -25 L -35 -25 Z" fill="white" />
+    <rect x="-35" y="-25" width="70" height="55" rx="6" fill="white" />
+    
+    <!-- Handle -->
+    <path d="M -20 -30 Q 0 -55 20 -30" stroke="white" stroke-width="6" fill="none" stroke-linecap="round" />
+    
+    <!-- Accent stripe -->
+    <rect x="-35" y="5" width="70" height="3" class="accent" />
+  </g>
+</svg>

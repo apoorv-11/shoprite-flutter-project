@@ -1,0 +1,23 @@
+<svg viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg">
+  <!-- ShopRite Adaptive Icon Foreground (Android) -->
+  <!-- This layer sits on top of the background and is safe within the safe zone -->
+  <defs>
+    <style>
+      .icon-white { fill: white; }
+      .icon-accent { fill: #F2A900; }
+    </style>
+  </defs>
+  
+  <!-- Shopping bag icon -->
+  <g transform="translate(96, 96)">
+    <!-- Bag body -->
+    <path d="M -30 -20 L -25 -40 Q -25 -45 -20 -45 L 20 -45 Q 25 -45 25 -40 L 30 -20 L -30 -20 Z" class="icon-white" />
+    <rect x="-30" y="-20" width="60" height="50" rx="5" class="icon-white" />
+    
+    <!-- Handle -->
+    <path d="M -15 -25 Q 0 -50 15 -25" stroke="white" stroke-width="5" fill="none" stroke-linecap="round" />
+    
+    <!-- Accent stripe -->
+    <rect x="-30" y="10" width="60" height="2.5" class="icon-accent" />
+  </g>
+</svg>

@@ -1,0 +1,211 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# =========================
+# Flutter / Dart
+# =========================
+
+.flutter-plugins
+
+.packages
+build/
+coverage/
+
+# Generated Dart files
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# Flutter generated
+flutter_export_environment.sh
+
+# =========================
+# IDE
+# =========================
+.vscode/
+
+# Android Studio
+android/.idea/
+
+# VSCode history
+.history/
+
+# =========================
+# Logs
+# =========================
+*.tmp
+*.temp
+*.lock
+
+# Flutter logs
+flutter_*.log
+
+# =========================
+# OS Files
+# =========================
+Thumbs.db
+
+# =========================
+# Android
+# =========================
+
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+android/local.properties
+android/captures/
+
+# Generated APK/AAB
+*.apk
+*.aab
+
+# Gradle caches
+.gradle/
+
+# Build outputs
+android/build/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Firebase secrets (optional if public repo)
+android/app/google-services.json
+
+# =========================
+# iOS
+# =========================
+
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/app.flx
+
+ios/Pods/
+ios/.symlinks/
+ios/build/
+
+# Xcode
+*.xcworkspace
+*.xcuserdata
+*.xcuserstate
+
+# =========================
+# macOS
+# =========================
+
+macos/Pods/
+macos/build/
+
+# =========================
+# Linux
+# =========================
+
+linux/flutter/ephemeral/
+
+# =========================
+# Windows
+# =========================
+
+windows/flutter/ephemeral/
+
+# =========================
+# Web
+# =========================
+
+web/renderers/
+
+# =========================
+# Firebase
+# =========================
+
+.firebase/
+firebase-debug.log
+firestore-debug.log
+
+# =========================
+# Environment files
+# =========================
+
+.env
+.env.*
+*.env
+
+# =========================
+# Testing
+# =========================
+
+test/coverage_helper_test.dart
+
+# =========================
+# Copilot / AI generated clutter
+# =========================
+
+copilot/
+.ai/
+docs/generated/
+
+# AI markdown dumps
+*_notes.md
+*_analysis.md
+*_draft.md
+*_copilot.md
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.orig
+
+# =========================
+# Keep Assets
+# =========================
+
+!assets/
+!assets/icon/
+!assets/splash/
